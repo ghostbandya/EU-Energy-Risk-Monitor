@@ -32,10 +32,10 @@ With TTF easing at €46.93/MWh and carbon costs elevated, the cross-commodity i
 ## Charts
 
 ### Chart 1 — EU Gas Storage vs 5yr Seasonal Average
-![Gas Storage](output/charts/chart1_gas_storage.png)
+![Gas Storage](charts/chart1_gas_storage.png)
 
 ### Chart 2 — EUA Carbon vs TTF Gas Price (90 Days)
-![EUA vs TTF](output/charts/chart2_eua_vs_ttf.png)
+![EUA vs TTF](charts/chart2_eua_vs_ttf.png)
 
 ---
 

@@ -192,7 +192,7 @@ def run():
         power_rows     = "\n".join(rows)
         chart3_section = (
             "\n### Chart 3 -- Power Prices & Clean Spark Spread\n"
-            "![Power](output/charts/chart3_power_spark.png)\n"
+            "![Power](charts/chart3_power_spark.png)\n"
         )
 
     # Helper: derive signal labels from metric thresholds
@@ -248,20 +248,20 @@ def run():
         "## Charts",
         "",
         "### Chart 1 -- EU Gas Storage vs 5yr Seasonal Average",
-        "![Gas Storage](output/charts/chart1_gas_storage.png)",
+        "![Gas Storage](charts/chart1_gas_storage.png)",
         "",
         "### Chart 2 -- EUA Carbon vs TTF Gas (90 Days)",
-        "![EUA vs TTF](output/charts/chart2_eua_vs_ttf.png)",
+        "![EUA vs TTF](charts/chart2_eua_vs_ttf.png)",
         "",
         chart3_section,
         "### Chart 4 -- TTF Curve Signal: 30d vs 90d MA (Backwardation / Contango)",
-        "![TTF Curve](output/charts/chart4_ttf_curve.png)",
+        "![TTF Curve](charts/chart4_ttf_curve.png)",
         "",
         "### Chart 5 -- EU Gas Injection Pace vs Seasonal Average",
-        "![Injection Pace](output/charts/chart5_injection_pace.png)",
+        "![Injection Pace](charts/chart5_injection_pace.png)",
         "",
         "### Chart 6 -- Cross-Zone Power Spreads (vs DE Day-Ahead)",
-        "![Power Spreads](output/charts/chart6_power_spreads.png)",
+        "![Power Spreads](charts/chart6_power_spreads.png)",
         "",
         "---",
         "",
