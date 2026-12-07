@@ -5,11 +5,11 @@
 
 ## Trading Narrative
 
-EU gas storage stands at 60.8% full, near the 5-year seasonal average by nan ppt. The daily injection rate is running below its 30-day average by 98 GWh, meaning the storage build is running below seasonal norms, compounding the supply risk. Heading into the injection season with storage this lean increases the probability of a tight winter supply balance.
+EU gas storage is 60.8% full as of 6 December, down from a peak of roughly 75% in early November, with the winter draw now well under way. Gross injections have fallen to 218 GWh/day, 98 GWh below their 30-day average, so withdrawals now set the pace. The speed of the draw is the number to watch.
 
-EUA carbon is falling at EUR 80.46/tonne (-2.6% over 30 days), offering some relief on generation costs, though absolute levels remain elevated. Gas and carbon are showing little cross-commodity correlation recently (30-day correlation: 0.22).
+TTF M+1 is EUR 80.20/MWh. It's down 6.3% over 30 days and 4.7% below its 90-day average, but still up 11.5% over 90 days after peaking above EUR 100 in late October. EUAs are steady at EUR 80.46/t (−2.6% over 30 days). With a 30-day correlation of only 0.22, carbon isn't amplifying moves in gas.
 
-With TTF easing at EUR 80.20/MWh and carbon costs elevated, the cross-commodity input stack keeps near-curve power balanced. The TTF curve discount of -4.7% signals contango — near-term prices are below the 90-day mean, suggesting the market is relaxed on prompt supply but cautious further out. Day-Ahead prices across the five monitored markets: DE EUR 259/MWh, FR EUR 246/MWh, NL EUR 254/MWh, BE EUR 252/MWh, ES EUR 210/MWh. The EUR 49/MWh spread between DE (highest) and ES (lowest) signals grid congestion or divergent fuel/renewable mix. The DE–ES spread of EUR 49/MWh reflects Iberian grid constraints and a higher renewable contribution in Spain. The DE clean spark spread at EUR 79.32/MWh confirms gas-fired generation is profitable at current prices. The primary risk flag is the storage deficit: any demand spike or supply disruption (Norwegian outages, LNG diversion) would re-price the forward curve sharply higher. Watch daily injection prints and TTF prompt spreads as leading indicators.
+Day-ahead power has pulled back from the early-December spike above EUR 500/MWh: DE EUR 259, NL 254, BE 252, FR 246, ES 210. Northwest Europe is pricing within EUR 13 of Germany, while Spain sits EUR 49 below, which points to weak price coupling with Iberia. The DE clean spark spread of EUR 79/MWh keeps gas-fired plants well in the money. Watch the daily storage draw, whether TTF holds around EUR 80, and any renewed widening of the DE–ES spread.
 
 ---
 
